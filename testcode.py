@@ -1,4 +1,4 @@
-sn=random.randint(1,50)
+sn=srandom.randint(1,50)
 a=0
 ma=5
 while a<ma:
@@ -17,3 +17,7 @@ while a<ma:
             print("hint warm")
         else:
             print("hint hot")
+remaining=max_attempts(5)
+if remaing>=0:
+    print("you have 4 chancess:")
+
