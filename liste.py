@@ -1,0 +1,11 @@
+list=[]
+print(list)
+list1=["lilly","emma","Ria"]
+print(list1)
+list2=["tree","candy",1,8,4]*3
+print(list2)
+list3=[20,60,80,100]
+list3=list3[::-1]
+print(list3)
+x=len(list2)
+print(x)
